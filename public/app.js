@@ -8,7 +8,7 @@ let items = [];
 let next = null;
 let loading = false;
 let query = '';
-let unreadOnly = localStorage.unreadOnly !== '0';
+let unreadOnly = localStorage.unreadOnly === '1';
 let listMaxId = 0; // newest article id when the list was loaded
 let cursor = -1; // keyboard position
 let listToken = 0;
