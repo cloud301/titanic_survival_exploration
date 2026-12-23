@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FeedHub</title>
+  <link rel="icon" href="/icon.svg">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav id="sidebar" aria-label="分類"></nav>
+  <div id="scrim"></div>
+  <div id="stage">
+    <main id="scroller" tabindex="0">
+      <header id="head"></header>
+      <div id="content"></div>
+    </main>
+    <div id="track" aria-hidden="true"><div id="thumb"></div></div>
+    <button id="top" type="button" title="回頂部" aria-label="回頂部" hidden>↑</button>
+    <section id="reader" aria-label="文章" tabindex="-1" hidden></section>
+  </div>
+  <div id="toast" role="status"></div>
+  <dialog id="dialog"></dialog>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

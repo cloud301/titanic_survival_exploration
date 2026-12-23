@@ -1,0 +1,19 @@
+{
+  "name": "feedhub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-hosted RSS reader with Feedly import",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test"
+  },
+  "dependencies": {
+    "entities": "^9.0.0",
+    "fast-xml-parser": "^5.12.1",
+    "sanitize-html": "^2.19.0"
+  }
+}

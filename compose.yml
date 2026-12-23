@@ -1,0 +1,14 @@
+services:
+  feedhub:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      TZ: Asia/Taipei
+      FETCH_TIMES: ${FETCH_TIMES:-07:30}
+      APP_PASSWORD: ${APP_PASSWORD:?請在 .env 設定 APP_PASSWORD}
+    volumes:
+      - feedhub-data:/app/data
+volumes:
+  feedhub-data:
